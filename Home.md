@@ -1,3 +1,3 @@
 Welcome to the FinTrack wiki!
 
-The main file of whole code is Login.py
+The Base file of code is Login.py
